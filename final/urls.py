@@ -21,4 +21,5 @@ from app import views
 urlpatterns = [
     path('admin/', admin.site.urls),          # Django admin — unique namespace
     path('', include('app.urls')),  # Your app URLs — no conflict
+    
 ]
